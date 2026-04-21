@@ -1,0 +1,12 @@
+{
+  "geode": "*",
+  "gd": {
+    "win": "*"
+  },
+  "version": "{{VERSION}}",
+  "id": "{{MOD_ID}}",
+  "name": "{{MOD_NAME}}",
+  "developer": "{{DEVELOPER}}",
+  "description": "Built with Topaz IDE",
+  "dependencies": {}
+}
